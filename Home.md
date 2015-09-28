@@ -101,3 +101,36 @@ for(var i=0; i<10000; i++) {
 ```
 
 <img src="http://i.imgur.com/FF2Zy7m.png" align="left"><img src="http://i.imgur.com/FF2Zy7m.png" align="left"><img src="http://i.imgur.com/FF2Zy7m.png" align="left"><img src="http://i.imgur.com/FF2Zy7m.png" align="left"><img src="http://i.imgur.com/FF2Zy7m.png" align="left"><img src="http://i.imgur.com/FF2Zy7m.png" align="left">
+
+***
+
+## Penrose triangle path
+
+```
+var sides = 3;
+var size = 300;
+var thick = 50;
+
+for (var i=0; i<sides; i++) {
+  f(size-thick*4);
+  l(1/sides);
+  f(size-thick*2);
+  l(1/sides);
+  f(size-thick);
+  l(1/sides/2);
+  f(thick);
+
+  penUp();
+  color('red');
+  l(1/sides);
+  f(size-thick*2);
+  r(1/sides);
+  f(size-thick*4);
+  l(1/2);
+  color('black');
+  penDown();
+}
+
+```
+
+![penrose path](http://i.imgur.com/tCiYWcl.png)
