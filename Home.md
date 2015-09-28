@@ -1,4 +1,4 @@
-<a href="http://www.flickr.com/photos/forresto/8447807698/" title="cross-folded by fo.ol, on Flickr"><img src="http://farm9.staticflickr.com/8373/8447807698_d61b0707ba.jpg" width="375" height="500" alt="cross-folded" align="right"></a> [Swiss Cross](http://forresto.github.com/turtle-svg/#code/jY7LDoIwEEX3/Yq7LIlIwWCMRFcuXfoDDZliEyimlLow/LsFNUaN0d2cM3ceSYKdlWdIWCp722lP6E6ypFjputamQrCe1sxLi46qhozbk6ncERukecFUb0qnW4PeaMe1IytHjHBhgFZ4KmwhbhpvYcRIo2JqWC7mWX6HrynFX175Ff9n6cAG1rSeDi1fiBkyEazrrRk5WQWY5pah+Dz+aF0B)
+## [Swiss Cross](http://forresto.github.com/turtle-svg/#code/jY7LDoIwEEX3/Yq7LIlIwWCMRFcuXfoDDZliEyimlLow/LsFNUaN0d2cM3ceSYKdlWdIWCp722lP6E6ypFjputamQrCe1sxLi46qhozbk6ncERukecFUb0qnW4PeaMe1IytHjHBhgFZ4KmwhbhpvYcRIo2JqWC7mWX6HrynFX175Ff9n6cAG1rSeDi1fiBkyEazrrRk5WQWY5pah+Dz+aF0B)
 
     // Draw a recursive space-filling curve:
     var segmentLength = 15;
@@ -19,10 +19,11 @@
     f(segmentLength);
     unit(6);
 
+<a href="http://www.flickr.com/photos/forresto/8447807698/" title="cross-folded by fo.ol, on Flickr"><img src="http://farm9.staticflickr.com/8373/8447807698_d61b0707ba.jpg" width="375" height="500" alt="cross-folded"></a>
 
 ***
 
-<img src="http://i.imgur.com/CTOJf52.png" align="right"> [golden spirograph](http://forresto.github.com/turtle-svg/#code/PY/NUsMgFIX3PMVZgjgCSbtK03VdOOPCF8BILDM0VIh1HCfvLn+6uXAv57ucIwTevXszC+LVBu3w+g0ldphsmJyBDlMkNx3wfHrECKrA8aTX80P8CCvdMwaBbiBk/lym1fqlLaNx0s6wHwJk2CZUDqkR4uJv5sXTTt6jkyzPvs7WGYpC4AiFglUwrub6xzYlaBkeKsBQxcBMFRva3VEl6r67HOZ/nknOa7eVWlVjO0WOmZ83shHSrPYyeVX7bJbMPoCWRKMcYA/dLlXOq4sWvc9SpD7Qvvy9/QI=)
+## [golden spirograph](http://forresto.github.com/turtle-svg/#code/PY/NUsMgFIX3PMVZgjgCSbtK03VdOOPCF8BILDM0VIh1HCfvLn+6uXAv57ucIwTevXszC+LVBu3w+g0ldphsmJyBDlMkNx3wfHrECKrA8aTX80P8CCvdMwaBbiBk/lym1fqlLaNx0s6wHwJk2CZUDqkR4uJv5sXTTt6jkyzPvs7WGYpC4AiFglUwrub6xzYlaBkeKsBQxcBMFRva3VEl6r67HOZ/nknOa7eVWlVjO0WOmZ83shHSrPYyeVX7bJbMPoCWRKMcYA/dLlXOq4sWvc9SpD7Qvvy9/QI=)
 
     // golden spiral by 1/4 circle arcs
     var PHI = (1 + Math.sqrt(5)) / 2;
@@ -48,9 +49,11 @@
       r(3/4);
     }
 
+<img src="http://i.imgur.com/CTOJf52.png"> 
+
 ***
 
-<img src="http://i.imgur.com/Z8vr58F.png" align="right"> [Swirl necklace](http://forresto.github.com/turtle-svg/#code/JY7BCoMwEETv+Yo5plUwrVQo6rWnHvsDwSYQiK5soh6K/94Y9zTMewy7akbYHHv0sMs0REeTDNHMoYTVwwU/AVhiyDWZrlctXJd5CkVxciAuPL2NjfJWZYgC7kzXY6XN0kireRFvmr/ykbtd7K0QR/8heVeqRK1UIqKqMC4+utmbALKoodlgIPIifyuf6Uo0TZPsPw==)
+## [Swirl necklace](http://forresto.github.com/turtle-svg/#code/JY7BCoMwEETv+Yo5plUwrVQo6rWnHvsDwSYQiK5soh6K/94Y9zTMewy7akbYHHv0sMs0REeTDNHMoYTVwwU/AVhiyDWZrlctXJd5CkVxciAuPL2NjfJWZYgC7kzXY6XN0kireRFvmr/ykbtd7K0QR/8heVeqRK1UIqKqMC4+utmbALKoodlgIPIifyuf6Uo0TZPsPw==)
 
     var swirl = function(steps, fac) {
       for (var i=0; i<steps; i++) {
@@ -64,9 +67,11 @@
     // multiples of 3 are cool
     swirl(9999, 666);
 
+<img src="http://i.imgur.com/Z8vr58F.png"> 
+
 ***
 
-<img src="http://i.imgur.com/mbqdAIc.png" align="right"> [Groovy pentagon](http://forresto.github.com/turtle-svg/#code/JY07CoBADET7PcWUkRWNhdXqYcQPBERl46cQ7+4au2HeG+bsIvSSOKPFdCz9LutCuo+b5lAZRs1wO2BaI+hMrrQcII0ZKXj/82SQZMHSTFVpU3hwwcy1gcc9wdkVVTVzjq9+AQ==)
+## [Groovy pentagon](http://forresto.github.com/turtle-svg/#code/JY07CoBADET7PcWUkRWNhdXqYcQPBERl46cQ7+4au2HeG+bsIvSSOKPFdCz9LutCuo+b5lAZRs1wO2BaI+hMrrQcII0ZKXj/82SQZMHSTFVpU3hwwcy1gcc9wdkVVTVzjq9+AQ==)
 
     var swirl = function(steps, sides) {
       for (var i=0; i<steps; i++) {
@@ -76,9 +81,11 @@
     };
     swirl(1500, 5);
 
+<img src="http://i.imgur.com/mbqdAIc.png"> 
+
 ***
 
-[A random walk that tiles](http://forresto.github.com/turtle-svg/#code/hc2xDoIwEAbgvU/xj0WkFBMn0UHFSYwx7oYEiB1oTSkIMby7FQYT0Xi54fLnvjvfx1FnZYlNvIWL6HCOTjAKupKM5ErTOtEQS76ACANuyw6u6+BBAFNpuc9yQzkLvDgxV6YTmaqCOhPOZs7CrhSqznZK3xOd0qBPbIsc9HJTpTBCSdZghTnnw8lBrFvq2WgK3pNuZNqvxoIX+2EahPgUf56MgV1/f+gIeQI=)
+## [A random walk that tiles](http://forresto.github.com/turtle-svg/#code/hc2xDoIwEAbgvU/xj0WkFBMn0UHFSYwx7oYEiB1oTSkIMby7FQYT0Xi54fLnvjvfx1FnZYlNvIWL6HCOTjAKupKM5ErTOtEQS76ACANuyw6u6+BBAFNpuc9yQzkLvDgxV6YTmaqCOhPOZs7CrhSqznZK3xOd0qBPbIsc9HJTpTBCSdZghTnnw8lBrFvq2WgK3pNuZNqvxoIX+2EahPgUf56MgV1/f+gIeQI=)
 
 ```
 for(var i=0; i<10000; i++) {
@@ -100,11 +107,13 @@ for(var i=0; i<10000; i++) {
 }
 ```
 
-<img src="http://i.imgur.com/FF2Zy7m.png" align="left"><img src="http://i.imgur.com/FF2Zy7m.png" align="left"><img src="http://i.imgur.com/FF2Zy7m.png" align="left"><img src="http://i.imgur.com/FF2Zy7m.png" align="left"><img src="http://i.imgur.com/FF2Zy7m.png" align="left"><img src="http://i.imgur.com/FF2Zy7m.png" align="left">
+<img src="http://i.imgur.com/FF2Zy7m.png"><img src="http://i.imgur.com/FF2Zy7m.png"><img src="http://i.imgur.com/FF2Zy7m.png"><img src="http://i.imgur.com/FF2Zy7m.png"><img src="http://i.imgur.com/FF2Zy7m.png"><img src="http://i.imgur.com/FF2Zy7m.png">
 
 ***
 
-## Penrose triangle path
+## [Penrose triangle path](http://forresto.github.io/turtle-svg/#code/K0ssUijOTEktVrBVMLbmKgNzq1JBPAMDCL8kIzM5GyhgCuRzpeUXKWiARDNtDawVMm3AeoEMbW1NhWouBYU0DZB2XbAeLRNNa6BQjoahPlgZmIeiwIiAAlRpfSOoApgckFOQmhdaoAEWT87PyS/SUC9KTVEnzt4i3AoQLjdCNjspJzE5G2I60GKX/PI8kNW1XAA=)
+
+Path doesn't overlap
 
 ```
 var sides = 3;
