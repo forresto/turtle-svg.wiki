@@ -111,7 +111,7 @@ for(var i=0; i<10000; i++) {
 
 ***
 
-## [Penrose triangle path](http://forresto.github.io/turtle-svg/#code/K0ssUijOTEktVrBVMLbmKgNzq1JBPAMDCL8kIzM5GyhgBuUn5+fkF4HUR6sXpaao6yioJ+WUpoLo9KLU1Dz1WC6utPwiBQ2Q2kxbA2uFTBuwDUCGtramQjWXAsQIDYhB0ZmxmtZAsTQNkMW6YNu0jMFCORqG+mCtGApwSqNK6BtBpWCagJyC1LzQAg1izC/CKY3kPogNQENd8svzQMbWcgEA)
+## [Penrose triangle path](http://forresto.github.io/turtle-svg/#code/jU5LCsIwEN3nFLNLapVGC25id17BVelC26kGQ1JSraB4d/OpoEjB1cz7zHsz7C30ssEeCsgFGQK8o0ecR3w5yfrsiPWIa6OM9f6SWmzoHOhBXdHPo0XUtBKEtMYC82ZZcAFyEyrckqYJPAjEDBaTSlklwnEt882LUDfLA6XYMgunP4ZJ+VvIVqP0PnKgQ73r2D/5dlL++C82uNCtuWkf+yQv)
 
 Path doesn't overlap
 
@@ -119,7 +119,7 @@ Path doesn't overlap
 var sides = 3;
 var size = 300;
 var thick = 60;
-var colors = ['red', 'blue', 'green']
+var colors = ['red', 'blue', 'green'];
 
 for (var i=0; i<sides; i++) {
   color(colors[i]);
