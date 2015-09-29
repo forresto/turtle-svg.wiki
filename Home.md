@@ -111,16 +111,18 @@ for(var i=0; i<10000; i++) {
 
 ***
 
-## [Penrose triangle path](http://forresto.github.io/turtle-svg/#code/K0ssUijOTEktVrBVMLbmKgNzq1JBPAMDCL8kIzM5GyhgCuRzpeUXKWiARDNtDawVMm3AeoEMbW1NhWouBYU0DZB2XbAeLWNNa6BQjoahPlgZmIesAKc0qoS+EVQKpgnIKUjNCy3QAIsn5+fkF2moF6WmqBNjXxFOaST3GiGbnJSTmJwNMRtorUt+eR7I4louAA==)
+## [Penrose triangle path](http://forresto.github.io/turtle-svg/#code/K0ssUijOTEktVrBVMLbmKgNzq1JBPAMDCL8kIzM5GyhgBuUn5+fkF4HUR6sXpaao6yioJ+WUpoLo9KLU1Dz1WC6utPwiBQ2Q2kxbA2uFTBuwDUCGtramQjWXAsQIDYhB0ZmxmtZAsTQNkMW6YNu0jMFCORqG+mCtGApwSqNK6BtBpWCagJyC1LzQAg1izC/CKY3kPogNQENd8svzQMbWcgEA)
 
 Path doesn't overlap
 
 ```
 var sides = 3;
 var size = 300;
-var thick = 50;
+var thick = 60;
+var colors = ['red', 'blue', 'green']
 
 for (var i=0; i<sides; i++) {
+  color(colors[i]);
   f(size-thick*3);
   l(1/sides);
   f(size-thick);
@@ -130,16 +132,13 @@ for (var i=0; i<sides; i++) {
   f(thick);
 
   penUp();
-  color('red');
   l(1/sides);
   f(size-thick);
   r(1/sides);
   f(size-thick*3);
   l(1/2);
-  color('black');
   penDown();
 }
-
 ```
 
-![penrose path](http://i.imgur.com/tCiYWcl.png)
+![penrose path](http://i.imgur.com/VXjFHNP.png)
